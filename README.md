@@ -1,5 +1,7 @@
 # OSINT Targets Catalog
 
+## Frontend repo: https://github.com/Invod37/osint-frontend
+
 ## Project description
 **OSINT Targets Catalog** is a REST API service designed for storing and managing OSINT targets such as emails, domains, usernames, and social media accounts.  
 The application allows users to create, update, delete, and view targets.  
