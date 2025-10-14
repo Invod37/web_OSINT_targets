@@ -9,3 +9,4 @@ env/
 Thumbs.db 
 *.dump 
 *.sql 
+osint_catalog/asgi.py 
