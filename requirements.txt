@@ -1,0 +1,8 @@
+# requirements.txt
+Django
+djangorestframework
+django-cors-headers
+djangorestframework-simplejwt
+pytest
+pytest-django
+coverage
